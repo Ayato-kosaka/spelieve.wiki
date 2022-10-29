@@ -3,5 +3,9 @@
 1. [MaterialCommunityIcons](https://materialdesignicons.com/)
 1. [react-native-vector-icons](https://oblador.github.io/react-native-vector-icons/)/MaterialIcons
 
+# ActivityIndicator
+[react-native#ActivityIndicator](https://reactnative.dev/docs/activityindicator)を利用する
+見た目が良いから
+
 # Modal
 [react-native#Modal](https://reactnative.dev/docs/modal) を利用する
