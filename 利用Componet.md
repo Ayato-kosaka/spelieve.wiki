@@ -4,11 +4,11 @@
 1. [react-native-vector-icons](https://oblador.github.io/react-native-vector-icons/)/MaterialIcons
 
 # ActivityIndicator
-[react-native#ActivityIndicator](https://reactnative.dev/docs/activityindicator)を利用する
+[react-native#ActivityIndicator](https://reactnative.dev/docs/activityindicator)を利用する  
 見た目が良いから
 
 # Button
-[react-native#Button](https://reactnative.dev/docs/button)を利用する
+[react-native#Button](https://reactnative.dev/docs/button)を利用する  
 見た目が良いから
 
 # Modal
