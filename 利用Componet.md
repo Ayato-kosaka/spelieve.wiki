@@ -7,5 +7,9 @@
 [react-native#ActivityIndicator](https://reactnative.dev/docs/activityindicator)を利用する
 見た目が良いから
 
+# Button
+[react-native#Button](https://reactnative.dev/docs/button)を利用する
+見た目が良いから
+
 # Modal
 [react-native#Modal](https://reactnative.dev/docs/modal) を利用する
