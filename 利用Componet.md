@@ -11,5 +11,9 @@
 [react-native#Button](https://reactnative.dev/docs/button)を利用する  
 見た目が良いから
 
+# TextInput
+[react-native-paper#TextInput](https://callstack.github.io/react-native-paper/text-input.html)を利用する  
+見た目が良いから
+
 # Modal
 [react-native#Modal](https://reactnative.dev/docs/modal) を利用する
