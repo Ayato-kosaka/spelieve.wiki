@@ -1,7 +1,7 @@
 # Icon
-以下の優先順位で使用する
+以下の優先順位で使用する([react-native-vector-icons](https://oblador.github.io/react-native-vector-icons/))
 1. [MaterialCommunityIcons](https://materialdesignicons.com/)
-1. [react-native-vector-icons](https://oblador.github.io/react-native-vector-icons/)/MaterialIcons
+1. MaterialIcons
 
 # ActivityIndicator
 [react-native#ActivityIndicator](https://reactnative.dev/docs/activityindicator)を利用する  
