@@ -10,6 +10,7 @@
 # Button
 [react-native#Button](https://reactnative.dev/docs/button)を利用する  
 見た目が良いから
+**もしかしたらreact-native では、style のカスタムが悪いかも**
 
 # TextInput
 [react-native-paper#TextInput](https://callstack.github.io/react-native-paper/text-input.html)を利用する  
