@@ -1,20 +1,13 @@
+# react-native VS [react-native-paper](https://callstack.github.io/react-native-paper/4.0/)
+react-native と react-native-paper で同じ名称のコンポーネントが提供されている場合がある。
+その場合、theme を利用する都合上、react-native-paper を利用する。
+以下が例
+* ActivityIndicator
+* Button
+* TextInput
+* Modal
+
 # Icon
 以下の優先順位で使用する([react-native-vector-icons](https://oblador.github.io/react-native-vector-icons/))
 1. [MaterialCommunityIcons](https://materialdesignicons.com/)
 1. MaterialIcons
-
-# ActivityIndicator
-[react-native#ActivityIndicator](https://reactnative.dev/docs/activityindicator)を利用する  
-見た目が良いから
-
-# Button
-~~[react-native#Button](https://reactnative.dev/docs/button)を利用する  
-見た目が良いから~~
-react-native-paper を利用する
-
-# TextInput
-[react-native-paper#TextInput](https://callstack.github.io/react-native-paper/text-input.html)を利用する  
-見た目が良いから
-
-# Modal
-[react-native#Modal](https://reactnative.dev/docs/modal) を利用する
